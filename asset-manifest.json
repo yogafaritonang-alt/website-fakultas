@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/website-fakultas/static/css/main.6ce4ceac.css",
+    "main.js": "/website-fakultas/static/js/main.47a0f78e.js",
+    "static/js/453.5d8fa24c.chunk.js": "/website-fakultas/static/js/453.5d8fa24c.chunk.js",
+    "index.html": "/website-fakultas/index.html",
+    "main.6ce4ceac.css.map": "/website-fakultas/static/css/main.6ce4ceac.css.map",
+    "main.47a0f78e.js.map": "/website-fakultas/static/js/main.47a0f78e.js.map",
+    "453.5d8fa24c.chunk.js.map": "/website-fakultas/static/js/453.5d8fa24c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6ce4ceac.css",
+    "static/js/main.47a0f78e.js"
+  ]
+}
